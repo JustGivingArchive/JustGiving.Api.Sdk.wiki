@@ -9,3 +9,18 @@ If you have already included JustGivingClient.php, now you can initialize new ob
 `$client = new JustGivingClient("https://api-sandbox.justgiving.com/", "your app-key", 1, 
 	"apiunittest@justgiving.com", "password");
 `
+
+**Code above is required to do any request against our API!**
+
+## 1. Account requests
+### 1. AccountDetails
+Function that retrive currently authenticated user [RetrieveAccount](https://api.justgiving.com/docs/resources/v1/Account/Retrieve)
+`$response = $client->Account->AccountDetails();
+if($response->email != null)
+{
+$accountDetails = $response;
+echo $accountDetails->email;
+echo $accountDetails->firstName;
+}
+`
+## 2. Charity requests
