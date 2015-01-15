@@ -24,3 +24,6 @@ echo $accountDetails->firstName;
 }
 `
 ## 2. Charity requests
+## 3. Donations requests
+## 4. Event requests
+## 5. Fundraising requests
