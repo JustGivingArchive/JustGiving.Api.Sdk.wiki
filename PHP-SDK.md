@@ -6,6 +6,6 @@ First of all you have to include JustGivingClient.php to a file where you are go
 
 If you have already included JustGivingClient.php, now you can initialize new object of JustGivingClient.
 
-`$client = new JustGivingClient("https://api-sandbox.justgiving.com/", "0f938d22", 1, 
+`$client = new JustGivingClient("https://api-sandbox.justgiving.com/", "your app-key", 1, 
 	"apiunittest@justgiving.com", "password");
 `
