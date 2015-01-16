@@ -1,1 +1,31 @@
 Welcome to the JustGiving.Api.Sdk wiki!
+
+## 1. Account requests
+### 1. AccountDetails
+Function that retrive currently authenticated user [RetrieveAccount](https://api.justgiving.com/docs/resources/v1/Account/Retrieve)
+### 2. Create
+Function that create an user account in JustGiving [AccountRegistration](https://api.justgiving.com/docs/resources/v1/Account/Register)
+## 2. Charity requests
+### 1. GetCharityById
+Returns charity profile for a given charity id [GetCharityById](https://api.justgiving.com/docs/resources/v1/Charity/GetCharityById)
+### 2. GetCharityDonations
+Retrieve top 4 recently promoted charity donations [GetCharityDonations](https://api.justgiving.com/docs/resources/v1/Charity/GetCharityDonations)
+## 3. Donations requests
+### 1. RetrieveDonationDetails
+Gets the details of a donation by donationId. [RetriveDonationsDetails](https://api.justgiving.com/docs/resources/v1/Donation/Details)
+## 4. Event requests
+### 1. RegisterEvent
+Creates an event [RegisterEvent](https://api.justgiving.com/docs/resources/v1/Event/RegisterEvent)
+## 5. Fundraising requests
+### 1. RegisterFundraisingPage
+[RegisterFundraisingPage](https://api.justgiving.com/docs/resources/v1/Fundraising/RegisterFundraisingPage)
+### 2. GetFundraisingPages
+[GetFundraisingPages](https://api.justgiving.com/docs/resources/v1/Fundraising/GetFundraisingPages)
+### 3. GetFundraisingPageDetails
+[GetFundraisingPageDetails](https://api.justgiving.com/docs/resources/v1/Fundraising/GetFundraisingPageDetails)
+### 4. GetFundraisingPageDonations
+[GetFundraisingPageDonations](https://api.justgiving.com/docs/resources/v1/Fundraising/GetFundraisingPageDonations)
+### 5. UploadImage
+[UploadImage](https://api.justgiving.com/docs/resources/v1/Fundraising/UploadImage)
+### 6. DeleteFundraisingPageImage
+[DeleteFundraisingPageImage](https://api.justgiving.com/docs/resources/v1/Fundraising/DeleteFundraisingPageImage)
