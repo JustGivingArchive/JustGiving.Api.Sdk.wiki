@@ -36,3 +36,6 @@ Function that create an user account in JustGiving
 ### 1. RegisterFundraisingPage
 ### 2. GetFundraisingPages
 ### 3. GetFundraisingPageDetails
+### 4. GetFundraisingPageDonations
+### 5. UploadImage
+### 6. DeleteFundraisingPageImage
