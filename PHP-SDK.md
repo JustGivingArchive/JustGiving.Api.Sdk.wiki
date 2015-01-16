@@ -58,7 +58,7 @@ Creates an event [RegisterEvent](https://api.justgiving.com/docs/resources/v1/Ev
 ### 2. GetFundraisingPages
 [GetFundraisingPages](https://api.justgiving.com/docs/resources/v1/Fundraising/GetFundraisingPages)
 ### 3. GetFundraisingPageDetails
-[https://api.justgiving.com/docs/resources/v1/Fundraising/GetFundraisingPageDetails](GetFundraisingPageDetails)
+[GetFundraisingPageDetails](https://api.justgiving.com/docs/resources/v1/Fundraising/GetFundraisingPageDetails)
 ### 4. GetFundraisingPageDonations
 [GetFundraisingPageDonations](https://api.justgiving.com/docs/resources/v1/Fundraising/GetFundraisingPageDonations)
 ### 5. UploadImage
