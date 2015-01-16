@@ -54,8 +54,14 @@ Gets the details of a donation by donationId. [RetriveDonationsDetails](https://
 Creates an event [RegisterEvent](https://api.justgiving.com/docs/resources/v1/Event/RegisterEvent)
 ## 5. Fundraising requests
 ### 1. RegisterFundraisingPage
+[RegisterFundraisingPage](https://api.justgiving.com/docs/resources/v1/Fundraising/RegisterFundraisingPage)
 ### 2. GetFundraisingPages
+[GetFundraisingPages](https://api.justgiving.com/docs/resources/v1/Fundraising/GetFundraisingPages)
 ### 3. GetFundraisingPageDetails
+[https://api.justgiving.com/docs/resources/v1/Fundraising/GetFundraisingPageDetails](GetFundraisingPageDetails)
 ### 4. GetFundraisingPageDonations
+[GetFundraisingPageDonations](https://api.justgiving.com/docs/resources/v1/Fundraising/GetFundraisingPageDonations)
 ### 5. UploadImage
+[UploadImage](https://api.justgiving.com/docs/resources/v1/Fundraising/UploadImage)
 ### 6. DeleteFundraisingPageImage
+[DeleteFundraisingPageImage](https://api.justgiving.com/docs/resources/v1/Fundraising/DeleteFundraisingPageImage)
