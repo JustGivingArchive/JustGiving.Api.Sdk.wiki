@@ -23,7 +23,16 @@ echo $accountDetails->email;
 echo $accountDetails->firstName;
 }
 `
+### 2. Create
+Function that create an user account in JustGiving
 ## 2. Charity requests
+### 1. GetCharityById
+### 2. GetCharityDonations
 ## 3. Donations requests
+### 1. RetrieveDonationDetails
 ## 4. Event requests
+### 1. RegisterEvent
 ## 5. Fundraising requests
+### 1. RegisterFundraisingPage
+### 2. GetFundraisingPages
+### 3. GetFundraisingPageDetails
