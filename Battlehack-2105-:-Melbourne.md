@@ -39,8 +39,6 @@ As part of the redirection, the JustGiving Donation ID of the donation that was 
 ## Example SDI link
 http://www.justgiving.com/4w350m3/donation/direct/charity/248209?amount=25&currency=AUD&exitUrl=http%3A%2F%2Fwww.facebook.com%3Fjg?donationId=JUSTGIVING-DONATION-ID
 
-You can generate any SDI [here](http://jg-style-guide-app.elasticbeanstalk.com/GG.Umbraco/api-docs/donation.aspx)
-
 # Querying a donation
 Every donation successfully made will have a donationID returned (either via the SDI or in your email receipt) and sometimes the reference you attached to it via the SDI. 
 
