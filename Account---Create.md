@@ -1,7 +1,8 @@
 # AccountRegistration
 ## C# Usage
 ## PHP Usage
-`include_once 'ApiClients/Model/CreateAccountRequest.php';
+```php
+include_once 'ApiClients/Model/CreateAccountRequest.php';
 $request = new CreateAccountRequest();
 $request->email = "test+".$uniqueId."@test.com";
 $request->firstName = "first".$uniqueId;
@@ -16,4 +17,4 @@ $request->address->townOrCity = "testTownOrCity".$uniqueId;
 $request->address->postcodeOrZipcode = "M130EJ";
 $request->acceptTermsAndConditions = true;
 $response = $client->Account->Create($request);
-`
+```
