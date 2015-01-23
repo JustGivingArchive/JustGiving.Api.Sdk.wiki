@@ -2,7 +2,8 @@
 ## C# Usage
  
 ## PHP Usage
-`$response = $client->Charity->Retrieve(2050);
+```php
+$response = $client->Charity->Retrieve(2050);
 if($response != null)
 {
 $response->name;
@@ -12,4 +13,4 @@ if($response->donationDisplayAmounts != null)
 $response->donationDisplayAmounts[0]->amount;
 }
 }
-`
+```
