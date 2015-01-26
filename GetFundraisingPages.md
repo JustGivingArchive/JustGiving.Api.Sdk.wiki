@@ -1,6 +1,8 @@
 # GetFundraisingPages
 ## C# Usage
- 
+```csharp
+var response = client.Page.ListAll();
+``` 
 ## PHP Usage
 ```php
 $response = $client->Page->ListAll();
