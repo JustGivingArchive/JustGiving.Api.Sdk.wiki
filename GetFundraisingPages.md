@@ -2,7 +2,7 @@
 ## C# Usage
 ```csharp
 var response = client.Page.ListAll();
-var pagesName = response.Select(x => new
+var pagesId = response.Select(x => new
                     {
                         PageId = x.PageId
                     });
