@@ -17,7 +17,7 @@ Gets the details of a donation by donationId. [RetriveDonationsDetails](https://
 ### 1. [Register event](https://github.com/JustGiving/JustGiving.Api.Sdk/wiki/RegisterEvent)
 Creates an event [RegisterEvent](https://api.justgiving.com/docs/resources/v1/Event/RegisterEvent)
 ## 5. Fundraising requests
-### 1. RegisterFundraisingPage
+### 1. [Register fundraising page](https://github.com/JustGiving/JustGiving.Api.Sdk/wiki/RegisterFundraisingPage)
 [RegisterFundraisingPage](https://api.justgiving.com/docs/resources/v1/Fundraising/RegisterFundraisingPage)
 ### 2. GetFundraisingPages
 [GetFundraisingPages](https://api.justgiving.com/docs/resources/v1/Fundraising/GetFundraisingPages)
