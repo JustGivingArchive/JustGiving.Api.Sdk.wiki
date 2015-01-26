@@ -25,3 +25,8 @@ and then pass into JustGivingClient argument
 ```csharp
 var client = new JustGiving.Api.Sdk.JustGivingClient(clientConfig);
 ```
+To add authentication for your request, simply you have to set up username and password for client
+```csharp
+clientConfig.Username = "username";
+clientConfig.Password = "password";
+```
