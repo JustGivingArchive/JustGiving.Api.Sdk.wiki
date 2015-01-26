@@ -11,7 +11,7 @@ Returns charity profile for a given charity id [GetCharityById](https://api.just
 ### 2. [Get Charity Donations](https://github.com/JustGiving/JustGiving.Api.Sdk/wiki/GetCharityDonations)
 Retrieve top 4 recently promoted charity donations [GetCharityDonations](https://api.justgiving.com/docs/resources/v1/Charity/GetCharityDonations)
 ## 3. Donations requests
-### 1. RetrieveDonationDetails
+### 1. [Retrieve donation details](https://github.com/JustGiving/JustGiving.Api.Sdk/wiki/RetrieveDonationDetails)
 Gets the details of a donation by donationId. [RetriveDonationsDetails](https://api.justgiving.com/docs/resources/v1/Donation/Details)
 ## 4. Event requests
 ### 1. RegisterEvent
