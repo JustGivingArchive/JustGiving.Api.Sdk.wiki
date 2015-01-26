@@ -1,5 +1,26 @@
 # AccountRegistration
 ## C# Usage
+```csharp
+var createAccountRequest = new Api.Sdk.Model.Account.CreateAccountRequest
+            {
+                Email = "test@test.com",
+                FirstName = "test first name",
+                LastName = "test last name",
+                Password = "mypassword",
+                Title = "Other",
+                Address = new Api.Sdk.Model.Address
+                {
+                    Line1 = "Line1",
+                    Line2 = "Line2",
+                    Country = "United Kingdom",
+                    CountyOrState = "testCountyOrState",
+                    TownOrCity = "testTownOrCity",
+                    PostcodeOrZipcode = "M130EJ",
+                },
+                AcceptTermsAndConditions = true
+            };
+var page = client.Account.Create(createAccountRequest);
+```
 ## PHP Usage
 ```php
 include_once 'ApiClients/Model/CreateAccountRequest.php';
