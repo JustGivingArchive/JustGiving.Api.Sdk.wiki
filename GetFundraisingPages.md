@@ -4,7 +4,7 @@
 var response = client.Page.ListAll();
 var pagesName = response.Select(x => new
                     {
-                        PageName = x.PageShortName
+                        PageId = x.PageId
                     });
 ``` 
 ## PHP Usage
