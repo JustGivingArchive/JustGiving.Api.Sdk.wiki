@@ -4,6 +4,14 @@
 var clientConfig = new Api.Sdk.ClientConfiguration("https://api-sandbox.justgiving.com/", "0f938d22", 1);
 var client = new JustGiving.Api.Sdk.JustGivingClient(clientConfig);
 var page = client.Page.Retrieve("page-short-name-01");
+page.Media.Images.Select(x => new
+                {
+                    Url = x.Url
+                });
+page.Media.Videos.Select(x => new
+                {
+                    Url = x.Url
+                });
 ``` 
 ## PHP Usage
 ```php
