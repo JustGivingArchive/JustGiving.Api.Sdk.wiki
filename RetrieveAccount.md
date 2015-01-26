@@ -1,4 +1,4 @@
-# RetrieveAccount - AccountDetails
+# RetrieveAccount
 ## C# Usage
 `$response = $client->Account->AccountDetails();
 if($response->email != null)
