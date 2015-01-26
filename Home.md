@@ -14,7 +14,7 @@ Retrieve top 4 recently promoted charity donations [GetCharityDonations](https:/
 ### 1. [Retrieve donation details](https://github.com/JustGiving/JustGiving.Api.Sdk/wiki/RetrieveDonationDetails)
 Gets the details of a donation by donationId. [RetriveDonationsDetails](https://api.justgiving.com/docs/resources/v1/Donation/Details)
 ## 4. Event requests
-### 1. RegisterEvent
+### 1. [Register event](https://github.com/JustGiving/JustGiving.Api.Sdk/wiki/RegisterEvent)
 Creates an event [RegisterEvent](https://api.justgiving.com/docs/resources/v1/Event/RegisterEvent)
 ## 5. Fundraising requests
 ### 1. RegisterFundraisingPage
