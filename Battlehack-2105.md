@@ -15,7 +15,7 @@ We have over 15,000 global charities on JustGiving that can accept donations in 
 * Hearts for Heart (250221)
 * Keep Australia Beautiful (25004)
 
-The charityID is required in any donation string as the unique identifier of that charity. A charity's ID is the same on sandbox as it is on production.
+The charityID is required in any donation string as the unique identifier of that charity. If you want to test against our sandbox then please use our Demo Charity (ID = 2050)
 
 [Charity Search API](https://api.justgiving.com/docs/resources/v1/Search/CharitySearch)
 [Get Charity Details API](https://api.justgiving.com/docs/resources/v1/Charity/GetCharityById)
