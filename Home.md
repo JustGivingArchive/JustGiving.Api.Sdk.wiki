@@ -3,7 +3,7 @@ Welcome to the JustGiving.Api.Sdk wiki!
 ## 1. Account requests
 ### 1. AccountDetails
 Function that retrive currently authenticated user [RetrieveAccount](https://api.justgiving.com/docs/resources/v1/Account/Retrieve)
-### 2. Create
+### 2. [Create](https://github.com/JustGiving/JustGiving.Api.Sdk/wiki/Account---Create#accountregistration)
 Function that create an user account in JustGiving [AccountRegistration](https://api.justgiving.com/docs/resources/v1/Account/Register)
 ## 2. Charity requests
 ### 1. GetCharityById
