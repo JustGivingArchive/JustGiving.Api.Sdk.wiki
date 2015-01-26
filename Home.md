@@ -6,9 +6,9 @@ Function that retrive currently authenticated user [RetrieveAccount](https://api
 ### 2. [Account Create](https://github.com/JustGiving/JustGiving.Api.Sdk/wiki/Account---Create#accountregistration)
 Function that create an user account in JustGiving [AccountRegistration](https://api.justgiving.com/docs/resources/v1/Account/Register)
 ## 2. Charity requests
-### 1. GetCharityById
+### 1. [Get Charity by Id](https://github.com/JustGiving/JustGiving.Api.Sdk/wiki/GetCharityById)
 Returns charity profile for a given charity id [GetCharityById](https://api.justgiving.com/docs/resources/v1/Charity/GetCharityById)
-### 2. GetCharityDonations
+### 2. [Get Charity Donations](https://github.com/JustGiving/JustGiving.Api.Sdk/wiki/GetCharityDonations)
 Retrieve top 4 recently promoted charity donations [GetCharityDonations](https://api.justgiving.com/docs/resources/v1/Charity/GetCharityDonations)
 ## 3. Donations requests
 ### 1. RetrieveDonationDetails
