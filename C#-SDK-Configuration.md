@@ -1,4 +1,4 @@
-# Example usage of C# SDK
+# C# SDK Configuration
 
 First of all you have to download JustGiving SDK package from NuGet.org either from website [JustGiving SDK](http://www.nuget.org/packages/justgiving-sdk/) or by command
 
