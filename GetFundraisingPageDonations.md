@@ -4,7 +4,7 @@
 var response = client.Page.RetrieveDonationsForPage("page-short-name");
 if (response.Donations != null)
             {
-                foreach (var donation in donations)
+                foreach (var donation in response.Donations)
                 {
                     var donationAmount = donation.Amount;
                 }
