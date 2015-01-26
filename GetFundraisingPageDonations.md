@@ -2,11 +2,13 @@
 ## C# Usage
 ```csharp
 var response = client.Page.RetrieveDonationsForPage("page-short-name");
-var donations = response.Donations;
-foreach (var donation in donations)
-{
-  var donationAmount = donation.Amount;
-}
+if (response.Donations != null)
+            {
+                foreach (var donation in donations)
+                {
+                    var donationAmount = donation.Amount;
+                }
+            }
 ``` 
 ## PHP Usage
 ```php
