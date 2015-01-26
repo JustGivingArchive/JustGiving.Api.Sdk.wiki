@@ -19,13 +19,13 @@ Creates an event [RegisterEvent](https://api.justgiving.com/docs/resources/v1/Ev
 ## 5. Fundraising requests
 ### 1. [Register fundraising page](https://github.com/JustGiving/JustGiving.Api.Sdk/wiki/RegisterFundraisingPage)
 [RegisterFundraisingPage](https://api.justgiving.com/docs/resources/v1/Fundraising/RegisterFundraisingPage)
-### 2. GetFundraisingPages
+### 2. [Get fundraising pages](https://github.com/JustGiving/JustGiving.Api.Sdk/wiki/GetFundraisingPages)
 [GetFundraisingPages](https://api.justgiving.com/docs/resources/v1/Fundraising/GetFundraisingPages)
-### 3. GetFundraisingPageDetails
+### 3. [Get fundraising page details](https://github.com/JustGiving/JustGiving.Api.Sdk/wiki/GetFundraisingPageDetails)
 [GetFundraisingPageDetails](https://api.justgiving.com/docs/resources/v1/Fundraising/GetFundraisingPageDetails)
-### 4. GetFundraisingPageDonations
+### 4. [Get fundraising page donations](https://github.com/JustGiving/JustGiving.Api.Sdk/wiki/GetFundraisingPageDonations)
 [GetFundraisingPageDonations](https://api.justgiving.com/docs/resources/v1/Fundraising/GetFundraisingPageDonations)
-### 5. UploadImage
+### 5. [Upload image](https://github.com/JustGiving/JustGiving.Api.Sdk/wiki/UploadImage)
 [UploadImage](https://api.justgiving.com/docs/resources/v1/Fundraising/UploadImage)
-### 6. DeleteFundraisingPageImage
+### 6. [Delete fundraising page image](https://github.com/JustGiving/JustGiving.Api.Sdk/wiki/DeleteFundraisingPageImage)
 [DeleteFundraisingPageImage](https://api.justgiving.com/docs/resources/v1/Fundraising/DeleteFundraisingPageImage)
