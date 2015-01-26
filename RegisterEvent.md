@@ -12,6 +12,7 @@ var eventRequest = new Api.Sdk.Model.Event.Event
             };
 
 var response = client.Event.Create(eventRequest);
+var eventUri = response.Next.Uri;
 ``` 
 ## PHP Usage
 ```php
