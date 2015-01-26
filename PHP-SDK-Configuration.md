@@ -1,4 +1,4 @@
-# Example usage of PHP SDK
+# PHP SDK Configuration
 
 First of all you have to include JustGivingClient.php to a file where you are going to reffer to our API.
 
