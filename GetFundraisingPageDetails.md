@@ -1,6 +1,10 @@
 # GetFundraisingPageDetails
 ## C# Usage
- 
+```csharp
+var clientConfig = new Api.Sdk.ClientConfiguration("https://api-sandbox.justgiving.com/", "0f938d22", 1);
+var client = new JustGiving.Api.Sdk.JustGivingClient(clientConfig);
+var page = client.Page.Retrieve("page-short-name-01");
+``` 
 ## PHP Usage
 ```php
 $response = $client->Page->Retrieve("page-short-name-01");
