@@ -10,3 +10,4 @@ Then if you have downloaded a JustGiving SDK you have to create an instance of J
 ```csharp
 var client = new JustGiving.Api.Sdk.JustGivingClient("APIKEY");
 ```
+**Code above is required to do any request against our API!**
