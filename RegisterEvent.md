@@ -1,6 +1,18 @@
 # RegisterEvent
 ## C# Usage
- 
+```csharp
+var eventRequest = new Api.Sdk.Model.Event.Event
+            {
+                Name = "Playing Mario for 48 hours for charity",
+                Description = "This is an event description",
+                CompletionDate = new DateTime(2016, 1, 1),
+                ExpiryDate = new DateTime(2020, 1, 1),
+                StartDate = DateTime.Now,
+                EventType = "OtherCelebration"
+            };
+
+var response = client.Event.Create(eventRequest);
+``` 
 ## PHP Usage
 ```php
 include_once 'ApiClients/Model/Event.php';
