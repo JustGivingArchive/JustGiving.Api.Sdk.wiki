@@ -16,6 +16,10 @@ If you would like to change an environment simply you have to create an instance
 ```csharp
 var clientConfig = new Api.Sdk.ClientConfiguration("https://api-sandbox.justgiving.com/", "api-key", 1);
 ```
+or for live server
+```csharp
+var clientConfig = new Api.Sdk.ClientConfiguration("https://api.justgiving.com/", "api-key", 1);
+```
 and then pass into JustGivingClient argument
 
 ```csharp
