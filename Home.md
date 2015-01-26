@@ -1,5 +1,7 @@
 Welcome to the JustGiving.Api.Sdk wiki!
-
+## Configuration
+### [C# Configuration](https://github.com/JustGiving/JustGiving.Api.Sdk/wiki/C%23-SDK-Configuration)
+### [PHP Configuration](https://github.com/JustGiving/JustGiving.Api.Sdk/wiki/PHP-SDK-Configuration)
 ## 1. Account requests
 ### 1. [Account Details](https://github.com/JustGiving/JustGiving.Api.Sdk/wiki/RetrieveAccount)
 Function that retrive currently authenticated user [RetrieveAccount](https://api.justgiving.com/docs/resources/v1/Account/Retrieve)
