@@ -2,6 +2,10 @@
 ## C# Usage
 ```csharp
 var response = client.Page.ListAll();
+var pagesName = response.Select(x => new
+                    {
+                        PageName = x.PageShortName
+                    });
 ``` 
 ## PHP Usage
 ```php
