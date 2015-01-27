@@ -1,6 +1,30 @@
 # RegisterFundraisingPage
 ## C# Usage
- 
+```csharp
+var registerPageRequest = new Api.Sdk.Model.Page.RegisterPageRequest()
+            {
+                PageShortName = "",
+                PageTitle = "",
+                CharityId = 1,
+                EventId = 1,
+                TargetAmount = 20,
+                JustGivingOptIn = true,
+                CharityOptIn = true,
+                IsCharityFunded = true,
+                PageStory = "",
+                Images = new List<JustGiving.Api.Sdk.Model.Page.ImageInfo>()
+                {
+                    new ImageInfo
+                    {
+                        Url = "asdasd",
+                        IsDefault = true,
+                        Caption= "asdasd"
+                    }
+                }
+            };
+
+var response = client.Page.Create(registerPageRequest);
+``` 
 ## PHP Usage
 ```php
 include_once 'ApiClients/Model/RegisterPageRequest.php';
