@@ -24,6 +24,7 @@ var registerPageRequest = new Api.Sdk.Model.Page.RegisterPageRequest()
             };
 
 var response = client.Page.Create(registerPageRequest);
+var pageUri = response.Next.Uri;
 ``` 
 ## PHP Usage
 ```php
