@@ -30,3 +30,11 @@ To add authentication for your request, simply you have to set up username and p
 clientConfig.Username = "username";
 clientConfig.Password = "password";
 ```
+# Data API
+If you are going to use C# SDK against Data API you have to add new attribute into your web.config or app.config
+```
+<justGivingDataSdk CharityId="yourCharityId" RootDomain="environmentAPIUrl " ApiVersion="1" ApiKey="yourAppKey" Username="justgivingUserName" Password="password" />
+```
+RootDomain is basically an endpoint of chosen environment (live or sandbox) http://dataapi.justgiving.com/ or http://dataapi-sandbox.justgiving.com/
+
+This is required to make any request against Data API. 
