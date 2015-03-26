@@ -1,45 +1,69 @@
-# C# SDK Configuration
+C# SDK Configuration
+====================
 
-First of all you have to download JustGiving SDK package from NuGet.org either from website [JustGiving SDK](http://www.nuget.org/packages/justgiving-sdk/) or by command
+Using NuGet, install the [JustGiving SDK package](http://www.nuget.org/packages/justgiving-sdk/) into your project either from the NuGet GUI or using the PowerShell console:
 
 ```powershell
 PM> Install-Package justgiving-sdk
 ```
 
-Then if you have downloaded a JustGiving SDK you have to create an instance of JustGivingClient
+Next, create an instance of the ```JustGivingClient``` class passing in your API key obtained from the [API Management portal](https://apimanagement.justgiving.com/).
+
 ```csharp
 var client = new JustGiving.Api.Sdk.JustGivingClient("APIKEY");
 ```
-**Code above is required to do any request against our API!**
 
-If you would like to change an environment simply you have to create an instance of ClientConfiguration
+By default, this client will make anonymous requests against the JustGiving Production API instance. Initially, you probably want to make requests against the Sandbox instance. This can be configured by passing a ```ClientConfiguration``` object to the constructor as follows:
+
+##### Sandbox
+
 ```csharp
 var clientConfig = new Api.Sdk.ClientConfiguration("https://api-sandbox.justgiving.com/", "api-key", 1);
 ```
-or for live server
+
+##### Production
+
 ```csharp
 var clientConfig = new Api.Sdk.ClientConfiguration("https://api.justgiving.com/", "api-key", 1);
 ```
-and then pass into JustGivingClient argument
+
+Replace the ```api-key``` string with the API key you obtained earlier. Leave the version number at 1.
+
+Pass this into the ```JustGivingClient``` constructor.
 
 ```csharp
 var client = new JustGiving.Api.Sdk.JustGivingClient(clientConfig);
 ```
-To add authentication for your request, simply you have to set up username and password for client
+
+##### Authenticated requests
+
+To make authenticated requests, simply add your username and password to the client instance:
+
 ```csharp
 clientConfig.Username = "username";
 clientConfig.Password = "password";
 ```
-# Data API
-If you are going to use C# SDK against Data API you can set up connection configuration by two ways either by new attribute into your web.config or app.config or by setting up values for configuration object
 
-## Attribute in config file way
+Data API
+--------
+If you want to use the C# SDK against the Data API (not applicable to the standard API above), you can set up a connection configuration in two ways either by entering details into your web.config/app.config or by setting up values directly on the configuration object.
+
+### app.config configuration
+```
+<configSections>
+  <section name="justGivingDataSdk" type="JustGiving.Api.Data.Sdk.Configuration.JustGivingDataSdkConfiguration, JustGiving.Api.Data.Sdk"/>
+</configSections>
+```
+
 ```
 <justGivingDataSdk CharityId="yourCharityId" RootDomain="environmentAPIUrl " ApiVersion="1" ApiKey="yourAppKey" Username="justgivingUserName" Password="password" />
 ```
-RootDomain is basically an endpoint of chosen environment (live or sandbox) http://dataapi.justgiving.com/ or http://dataapi-sandbox.justgiving.com/
 
-## Properties set up way
+RootDomain is just the endpoint of the chosen environment (production or sandbox). For example, http://dataapi.justgiving.com/ or http://dataapi-sandbox.justgiving.com/.
+
+### Configuration instance
+
+In this case, the RootDomain is passed in as an argument to the constructor.
 
 ```csharp
 var dataConfig = new DataClientConfiguration("https://dataapi-sandbox.justgiving.com/", "apiKey", 1);
@@ -49,4 +73,4 @@ dataConfig.Password = "password";
 var client = new JustGivingDataClient(dataConfig);
 ```
 
-This is required to make any request against Data API. 
+This is required to make any request against the Data API. 
