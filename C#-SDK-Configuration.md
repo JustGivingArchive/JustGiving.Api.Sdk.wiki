@@ -1,6 +1,3 @@
-C# SDK Configuration
-====================
-
 Using NuGet, install the [JustGiving SDK package](http://www.nuget.org/packages/justgiving-sdk/) into your project either from the NuGet GUI or using the PowerShell console:
 
 ```powershell
@@ -53,7 +50,7 @@ If you want to use the C# SDK against the Data API (not applicable to the standa
 <configSections>
   <section name="justGivingDataSdk" type="JustGiving.Api.Data.Sdk.Configuration.JustGivingDataSdkConfiguration, JustGiving.Api.Data.Sdk"/>
 </configSections>
-<justGivingDataSdk CharityId="yourCharityId" RootDomain="environmentAPIUrl " ApiVersion="1" ApiKey="yourAppKey" Username="justgivingUserName" Password="password" />
+<justGivingDataSdk CharityId="yourCharityId" RootDomain="environmentAPIUrl" ApiVersion="1" ApiKey="yourAppKey" Username="justgivingUserName" Password="password" />
 ```
 
 RootDomain is just the endpoint of the chosen environment (production or sandbox). For example, http://dataapi.justgiving.com/ or http://dataapi-sandbox.justgiving.com/.
