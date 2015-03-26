@@ -49,13 +49,10 @@ Data API
 If you want to use the C# SDK against the Data API (not applicable to the standard API above), you can set up a connection configuration in two ways either by entering details into your web.config/app.config or by setting up values directly on the configuration object.
 
 ### app.config configuration
-```
+```xml
 <configSections>
   <section name="justGivingDataSdk" type="JustGiving.Api.Data.Sdk.Configuration.JustGivingDataSdkConfiguration, JustGiving.Api.Data.Sdk"/>
 </configSections>
-```
-
-```
 <justGivingDataSdk CharityId="yourCharityId" RootDomain="environmentAPIUrl " ApiVersion="1" ApiKey="yourAppKey" Username="justgivingUserName" Password="password" />
 ```
 
