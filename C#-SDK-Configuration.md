@@ -39,7 +39,7 @@ If you are going to use C# SDK against Data API you can set up connection config
 ```
 RootDomain is basically an endpoint of chosen environment (live or sandbox) http://dataapi.justgiving.com/ or http://dataapi-sandbox.justgiving.com/
 
-## Object
+## Properties set up way
 
 ```csharp
 var dataConfig = new DataClientConfiguration("https://dataapi-sandbox.justgiving.com/", "apiKey", 1);
