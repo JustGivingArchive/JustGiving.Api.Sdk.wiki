@@ -31,10 +31,22 @@ clientConfig.Username = "username";
 clientConfig.Password = "password";
 ```
 # Data API
-If you are going to use C# SDK against Data API you have to add new attribute into your web.config or app.config
+If you are going to use C# SDK against Data API you can set up connection configuration by two ways either by new attribute into your web.config or app.config or by setting up values for configuration object
+
+## Attribute in config file way
 ```
 <justGivingDataSdk CharityId="yourCharityId" RootDomain="environmentAPIUrl " ApiVersion="1" ApiKey="yourAppKey" Username="justgivingUserName" Password="password" />
 ```
 RootDomain is basically an endpoint of chosen environment (live or sandbox) http://dataapi.justgiving.com/ or http://dataapi-sandbox.justgiving.com/
+
+## Object
+
+```csharp
+var dataConfig = new DataClientConfiguration("https://dataapi-sandbox.justgiving.com/", "apiKey", 1);
+dataConfig.CharityId = 2050;
+dataConfig.Username = "userName";
+dataConfig.Password = "password";
+var client = new JustGivingDataClient(dataConfig);
+```
 
 This is required to make any request against Data API. 
