@@ -1,4 +1,5 @@
-# GetCharityById
+SDK examples for the [GetCharityById](https://api.justgiving.com/docs/resources/v1/Charity/GetCharityById) endpoint.
+
 ## C# Usage
 ```csharp
 var response = client.Charity.Retrieve(2050);
