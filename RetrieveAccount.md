@@ -1,4 +1,5 @@
-# RetrieveAccount
+SDK examples for the [RetrieveAccount](https://api.justgiving.com/docs/resources/v1/Account/Retrieve) endpoint.
+
 ## C# Usage
 ```csharp
 var response = client.Account.RetrieveAccount();
