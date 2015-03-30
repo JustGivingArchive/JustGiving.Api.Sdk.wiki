@@ -1,4 +1,5 @@
-# AccountRegistration
+SDK examples for the [AccountRegistration](https://api.justgiving.com/docs/resources/v1/Account/Register) endpoint.
+
 ## C# Usage
 ```csharp
 var createAccountRequest = new Api.Sdk.Model.Account.CreateAccountRequest
