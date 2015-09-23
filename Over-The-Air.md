@@ -2,17 +2,10 @@ The following example charities and code examples should help you get any applic
 
 # Charities
 
-We have over 15,000 global charities on JustGiving that can accept donations in multiple currencies. Here are some global charities you might want to consider using :
+The chosen charity for this hackathon is St Johns of Hoxton. Their charityID = 
 
-* Demo Charity (charityID = 2050)
-* Uncief (181813)
-* Oxfam (13441)
-* Save The Children (18570)
-* MSF (253)
+To test on sandbox please use charityID = 2050 as they are not listed on this environment. 
 
-The charityID is required in any donation string as the unique identifier of that charity. If you want to test against our sandbox then please use our Demo Charity (ID = 2050)
-
-[Charity Search API](https://api.justgiving.com/docs/resources/v1/Search/CharitySearch)
 [Get Charity Details API](https://api.justgiving.com/docs/resources/v1/Charity/GetCharityById)
 
 # Simple Donation Integration (SDI)
@@ -32,7 +25,7 @@ Donor is redirected based on the query string parameters you supply.
 As part of the redirection, the JustGiving Donation ID of the donation that was processed is supplied as a query string parameter, allowing you to request data related to the donation using the JustGiving API.
 
 ## Example SDI link
-http://www.justgiving.com/4w350m3/donation/direct/charity/181813?amount=50&currency=USD&exitUrl=http%3A%2F%2Fwww.facebook.com%3Fjg?donationId=JUSTGIVING-DONATION-ID
+http://www.justgiving.com/4w350m3/donation/direct/charity/{charityID}?amount=50&currency=GBP&exitUrl=http%3A%2F%2Fwww.facebook.com%3Fjg?donationId=JUSTGIVING-DONATION-ID
 
 # Querying a donation
 Every donation successfully made will have a donationID returned (either via the SDI or in your email receipt) and sometimes the reference you attached to it via the SDI. 
