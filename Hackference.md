@@ -10,6 +10,8 @@ To test on sandbox please use charityID = 2050 as they are not listed on this en
 
 # Simple Donation Integration (SDI)
 
+Check out [developer portal](http://developer.justgiving.com/api-docs/donation/) that will help you to construct SDI
+
 A donation can be pre-constructed via the SDI which will take the donor from your app to JustGiving to make their donation and then back to a URL or AppID of your choosing. This allows you to start and finish the donation journey. You can also then query the donationID for additional data. 
 
 You build and promote a custom link to our donation process with extra parameters on the query string:
