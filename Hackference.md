@@ -2,7 +2,7 @@ The following example charities and code examples should help you get any applic
 
 # Charities
 
-The chosen charity for this hackathon is St Johns of Hoxton. Their charityID = 238204
+The chosen charity for this hackathon is University of Birmingham. Their charityID = 246720
 
 To test on sandbox please use charityID = 2050 as they are not listed on this environment. 
 
