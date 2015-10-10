@@ -1,9 +1,6 @@
 The following example charities and code examples should help you get any application up and running. Any questions, please contact @jghackers for support throughout the course of the hack.
 
 # Charities
-
-The chosen charity for this hackathon is University of Birmingham. Their charityID = 246720
-
 To test on sandbox please use charityID = 2050 as they are not listed on this environment. 
 
 [Get Charity Details API](https://api.justgiving.com/docs/resources/v1/Charity/GetCharityById)
