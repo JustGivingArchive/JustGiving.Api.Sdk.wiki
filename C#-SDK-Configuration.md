@@ -15,7 +15,7 @@ By default, this client will make anonymous requests against the JustGiving Prod
 ##### Sandbox
 
 ```csharp
-var clientConfig = new Api.Sdk.ClientConfiguration("https://api-sandbox.justgiving.com/", "api-key", 1);
+var clientConfig = new Api.Sdk.ClientConfiguration("https://api.sandbox.justgiving.com/", "api-key", 1);
 ```
 
 ##### Production
@@ -53,14 +53,14 @@ If you want to use the C# SDK against the Data API (not applicable to the standa
 <justGivingDataSdk CharityId="yourCharityId" RootDomain="environmentAPIUrl" ApiVersion="1" ApiKey="yourAppKey" Username="justgivingUserName" Password="password" />
 ```
 
-RootDomain is just the endpoint of the chosen environment (production or sandbox). For example, http://dataapi.justgiving.com/ or http://dataapi-sandbox.justgiving.com/.
+RootDomain is just the endpoint of the chosen environment (production or sandbox). For example, http://dataapi.justgiving.com/ or http://dataapi.sandbox.justgiving.com/.
 
 ### Configuration instance
 
 In this case, the RootDomain is passed in as an argument to the constructor.
 
 ```csharp
-var dataConfig = new DataClientConfiguration("https://dataapi-sandbox.justgiving.com/", "apiKey", 1);
+var dataConfig = new DataClientConfiguration("https://dataapi.sandbox.justgiving.com/", "apiKey", 1);
 dataConfig.CharityId = 2050;
 dataConfig.Username = "userName";
 dataConfig.Password = "password";
