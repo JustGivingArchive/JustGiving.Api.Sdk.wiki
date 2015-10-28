@@ -9,7 +9,7 @@ include_once 'JustGivingClient.php';
 If you have already included JustGivingClient.php, now you can initialize new object of JustGivingClient.
 
 ```php
-$client = new JustGivingClient("https://api-sandbox.justgiving.com/", "your app-key", 1, 
+$client = new JustGivingClient("https://api.sandbox.justgiving.com/", "your app-key", 1, 
 	"apiunittest@justgiving.com", "password");
 ```
 
